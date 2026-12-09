@@ -4,7 +4,7 @@
 
 **NutriPlan** est une application mobile open source qui aide les étudiants et jeunes actifs ayant un objectif ou une contrainte alimentaire (perte de poids, prise de masse, allergie, sans gluten, carence) à planifier leurs repas de la semaine : un plan personnalisé, des menus avec les macros de chaque repas, une liste de courses exacte et la comparaison du panier dans les magasins proches.
 
-Projet Fil Rouge 2027 · Master Tech-Lead / CTO · HETIC. Énoncé : <https://learn.glassworks.tech/projet-fil-rouge-2027/>
+Projet Fil Rouge 2027 · Groupe 6 · Master Tech-Lead / CTO · HETIC. Énoncé : <https://learn.glassworks.tech/projet-fil-rouge-2027/>
 
 ## Le problème
 

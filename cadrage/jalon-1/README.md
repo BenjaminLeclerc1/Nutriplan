@@ -1,6 +1,6 @@
 # Jalon 1 – Problème, terrain et marché
 
-NutriPlan · Groupe [n°] · Alexendre Elie, Aboubakar Bamba, Benjamin Leclerc
+NutriPlan · Groupe 6 · Alexendre Elie, Aboubakar Bamba, Benjamin Leclerc
 
 Support de présentation : [pres-nutrition.pptx](./pres-nutrition.pptx)
 
@@ -117,7 +117,9 @@ Nous créons donc un **nouveau projet open source**, en nous inspirant des briqu
 
 ## Déclaration d'usage de l'IA
 
-À compléter : outils utilisés (ex. Claude Code pour la mise en forme du README à partir de la présentation) et usages.
+Nous avons utilisé Claude Code (modèle Claude Opus) pour convertir notre présentation en README Markdown, générer les schémas Mermaid (parcours, parties prenantes, matrice) et proposer une première version du tableau comparatif.
+Le problème, la solution, les cibles et les choix de positionnement viennent du groupe ; l'IA n'a interrogé aucun utilisateur.
+Nous avons relu et validé l'ensemble du contenu, dont nous restons responsables.
 
 ## Contribution et regard critique
 
