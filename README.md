@@ -57,7 +57,7 @@ flowchart LR
 
 
 
-## Validation de la cible : questions-réponses simulées – Aboubakar Bamba
+## Validation de la cible : questions-réponses – Aboubakar Bamba
 
 **Partie réalisée par Aboubakar Bamba.** Chaque membre du groupe ajoutera la sienne, avec des questions posées à son entourage.
 
