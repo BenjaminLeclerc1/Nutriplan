@@ -72,39 +72,46 @@ Légende : `==>` flux d'argent · `-.->` influence · `-->` valeur rendue.
 
 ### Matrice de positionnement
 
+Chaque axe est une échelle de 0 à 3. Chaque niveau correspond à ce que l'outil fait concrètement, ce qui se vérifie en l'utilisant.
+
+| Niveau | Besoins nutritionnels (axe vertical) : ce que l'outil fait de mon objectif et de mes contraintes | Prix des courses (axe horizontal) : ce que l'outil fait du prix de mon panier |
+|---|---|---|
+| 0 | **Ignore** : aucune donnée nutritionnelle | **Ignore** : aucun prix |
+| 1 | **Filtre** : exclut selon un régime ou des allergènes | **Estime** : prix approximatif, calculé à la main |
+| 2 | **Mesure** : affiche kcal et macros, mais ne dit pas quoi manger | **Prix réel** d'un seul magasin |
+| 3 | **Prescrit** : menus calculés à partir du profil (besoins, objectif, contraintes) | **Compare** le même panier dans plusieurs magasins proches |
+
 ```mermaid
 quadrantChart
-    title Positionnement des alternatives
-    x-axis Budget non pris en compte --> Prix réel du panier
-    y-axis Nutrition générique --> Nutrition personnalisée
+    title Positionnement des alternatives (niveaux 0 à 3)
+    x-axis Prix ignoré --> Prix comparé entre magasins
+    y-axis Nutrition ignorée --> Nutrition prescrite
     quadrant-1 Nutrition + budget
     quadrant-2 Nutrition seule
     quadrant-3 Ni l'un ni l'autre
     quadrant-4 Budget seul
-    Diététicien·ne: [0.18, 0.94]
-    MyFitnessPal: [0.16, 0.72]
-    Mealie open source: [0.22, 0.41]
-    Notes, Excel et prospectus: [0.33, 0.16]
-    Jow: [0.62, 0.43]
-    Quiestlemoinscher: [0.82, 0.10]
-    NutriPlan: [0.85, 0.92]
+    Diététicien·ne: [0.125, 0.875]
+    MyFitnessPal: [0.125, 0.625]
+    Mealie open source: [0.125, 0.375]
+    Notes, Excel et prospectus: [0.375, 0.125]
+    Jow: [0.625, 0.375]
+    Quiestlemoinscher: [0.875, 0.125]
+    NutriPlan: [0.875, 0.875]
 ```
 
-**Pourquoi ces deux axes ?**
-
-- **Personnalisation nutritionnelle** : objectif, allergies, carences, macros, c'est le côté « santé » du problème.
-- **Prise en compte du budget** : prix réels du panier dans les magasins proches, c'est le côté « argent » du problème.
+**Pourquoi ces deux axes ?** Ce sont les deux moitiés de notre problème : la santé (manger selon son objectif et ses contraintes) et l'argent (payer ses courses le moins cher possible). Les alternatives atteignent le niveau 3 sur un seul axe, jamais sur les deux.
 
 ### Tableau comparatif
 
-| Alternative | Type | Personnalisation nutritionnelle | Prix du panier | Limite principale |
+| Alternative | Type | Nutrition (0-3) | Prix (0-3) | Limite principale |
 |---|---|---|---|---|
-| Statu quo : notes / Excel + prospectus | À la main | Faible | Partielle, manuelle | Long, à refaire chaque semaine |
-| Diététicien·ne | Service humain | Très forte | Non | Coûteux, pas de suivi quotidien ni de courses |
-| MyFitnessPal | Appli de suivi | Forte (calories, macros) | Non | Compte, mais ne dit pas quoi manger |
-| Mealie | Open source (auto-hébergé) | Faible | Non | Gestionnaire de recettes, pas de plan nutritionnel |
-| Jow | Appli de menus + courses | Moyenne | Partielle | Peu adapté aux contraintes médicales et objectifs précis |
-| Quiestlemoinscher | Comparateur de prix | Aucune | Forte | Aucun lien avec la nutrition |
+| Statu quo : notes / Excel + prospectus | À la main | 0 · Ignore | 1 · Estime | Long, à refaire chaque semaine |
+| Diététicien·ne | Service humain | 3 · Prescrit | 0 · Ignore | Coûteux, pas de suivi quotidien ni de courses |
+| MyFitnessPal | Appli de suivi | 2 · Mesure | 0 · Ignore | Compte, mais ne dit pas quoi manger |
+| Mealie | Open source (auto-hébergé) | 1 · Filtre | 0 · Ignore | Gestionnaire de recettes, pas de plan nutritionnel |
+| Jow | Appli de menus + courses | 1 · Filtre | 2 · Prix réel (1 magasin) | Peu adapté aux contraintes médicales et objectifs précis |
+| Quiestlemoinscher | Comparateur de prix | 0 · Ignore | 3 · Compare | Aucun lien avec la nutrition |
+| **NutriPlan** | Appli open source | **3 · Prescrit** | **3 · Compare** | |
 
 ### Conclusion : créer ou contribuer ?
 
