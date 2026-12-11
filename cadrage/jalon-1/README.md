@@ -86,8 +86,8 @@ quadrantChart
     quadrant-4 Budget seul
     Diététicien·ne: [0.18, 0.94]
     MyFitnessPal: [0.16, 0.72]
-    Mealie (open source): [0.22, 0.41]
-    Notes / Excel + prospectus: [0.33, 0.16]
+    Mealie open source: [0.22, 0.41]
+    Notes, Excel et prospectus: [0.33, 0.16]
     Jow: [0.62, 0.43]
     Quiestlemoinscher: [0.82, 0.10]
     NutriPlan: [0.85, 0.92]
