@@ -28,7 +28,7 @@ Support de présentation : [pres-nutrition.pptx](./pres-nutrition.pptx)
 | Temps | Chercher des recettes, calculer quantités et macros, faire la liste, comparer les magasins, chaque semaine |
 | Argent | Prix différents d'un magasin à l'autre, achats impulsifs, produits jetés, produits « sans gluten » plus chers |
 | Santé | Allergène oublié, carence qui persiste, apports mal calculés pour l'objectif |
-| Stress | « Qu'est-ce qu'on mange ce soir ? », culpabilité, objectif abandonné |
+| Manque de connaissances | Ne sait pas estimer ses besoins, ignore les macros de ses repas, ne sait pas quoi manger pour sa carence |
 
 ## 2. Preuves terrain
 
