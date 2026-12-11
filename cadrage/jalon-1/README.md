@@ -6,11 +6,11 @@ Support de présentation : [pres-nutrition.pptx](./pres-nutrition.pptx)
 
 ## 1. Énoncé en deux phrases
 
-**Problème.** Les étudiants et jeunes actifs qui suivent un objectif ou une contrainte alimentaire (perte de poids, prise de masse, allergie, sans gluten, carence) ont du mal à planifier chaque semaine des repas adaptés à leur objectif et à leur budget, parce que les informations sont éparpillées entre applis de calories, sites de recettes et prix des magasins, qu'ils doivent recouper eux-mêmes, ce qui leur coûte ≈ X h de planification et ≈ Y € de courses en trop par semaine, et souvent l'abandon de leur objectif.
+**Problème.** Les étudiants et jeunes actifs qui suivent un objectif ou une contrainte alimentaire (perte de poids, prise de masse, allergie, sans gluten, carence) ont du mal à planifier chaque semaine des repas adaptés à leur objectif et à leur budget, parce que les informations sont éparpillées entre applis de calories, sites de recettes et prix des magasins, qu'ils doivent recouper eux-mêmes, ce qui leur coûte ≈ 2 h de planification par semaine, des courses plus chères que nécessaire, et souvent l'abandon de leur objectif.
 
 **Solution.** NutriPlan est une application mobile qui permet aux étudiants et jeunes actifs ayant un objectif ou une contrainte alimentaire de manger adapté sans y passer des heures ni dépasser leur budget, grâce à un plan personnalisé, des menus de la semaine avec les macros de chaque repas et la comparaison du panier dans les magasins proches.
 
-> X et Y : moyennes issues de notre questionnaire (à compléter).
+> ≈ 2 h : estimation issue d'un seul entretien (Lucas), à confirmer. Le surcoût des courses n'a pas encore été mesuré.
 
 ### Le constat chiffré
 
@@ -32,40 +32,18 @@ Support de présentation : [pres-nutrition.pptx](./pres-nutrition.pptx)
 
 ## 2. Preuves terrain
 
-> À compléter avec les résultats réels.
+Nous avons mené **4 entretiens** : trois personnes de notre cible et une hors cible, pour comparer. Compte rendu complet : [questions-réponses](./questions-reponses-validation-cible.md).
 
-- **Questionnaire** : [lien vers le questionnaire]() · [lien vers les résultats]() · N réponses
-- **Entretiens** : N entretiens
-
-| Personne | Rôle / organisation | Profil cible |
-|---|---|---|
-| … | … | Étudiant·e, prise de masse |
-| … | … | Jeune actif·ve, perte de poids |
-| … | … | Personne cœliaque |
-| … | … | Parent d'enfant allergique |
-
-**Ce que nous avons appris** (dont ce qui contredit nos hypothèses initiales) :
-
-- …
-
-### Synthèse des questions-réponses – Aboubakar Bamba
-
-Quatre profils interrogés : trois dans notre cible et un hors cible. Réponses complètes : [questions-reponses-validation-cible.md](./questions-reponses-validation-cible.md).
-
-| Profil | Objectif ou contrainte | Blocage principal | Utiliserait NutriPlan ? |
+| Personne | Fonction | Organisation | Profil |
 |---|---|---|---|
-| Lucas, 21 ans, étudiant | Prise de masse | Le prix, trop long à comparer entre magasins | Oui, pour les repas et le panier le moins cher (3 à 4 € par mois maximum) |
-| Sarah, 26 ans, jeune active | Perte de poids | Le temps, et une appli qui ne dit pas quoi manger | Oui, surtout pour le batch cooking, mais sans saisir chaque aliment |
-| Inès, 23 ans, étudiante | Maladie cœliaque | Le prix du sans gluten et la peur de se tromper | Seulement si la source des infos sur les allergènes est vérifiable |
-| Ma sœur (hors cible) | Aucun | Pas grand-chose, parfois le manque d'idées | Peut-être pour les recettes, mais sans payer |
+| Lucas Mendez, 21 ans | Étudiant | Université Paris Cité | Prise de masse |
+| Sarah Chafoui, 26 ans | Jeune active, employée de caisse | Naturalia | Perte de poids |
+| Inès Lanane, 23 ans | Étudiante | Université Paris Cité | Maladie cœliaque |
+| Namizata Bamba | Étudiante | Université Paris Dauphine | Hors cible |
 
-**Ce qu'on en retient :**
+**Ce que nous avons appris.** Les trois personnes ayant un objectif ou une contrainte alimentaire utiliseraient NutriPlan, chacune à une condition : un prix bas pour Lucas (3 à 4 € par mois maximum), aucune saisie aliment par aliment pour Sarah, des informations vérifiables sur les allergènes pour Inès. Lucas passe environ deux heures par semaine à s'organiser.
 
-- **Le besoin vient de l'objectif ou de la contrainte alimentaire** : les trois profils qui en ont un utiliseraient NutriPlan, celui qui n'en a pas ne voit pas de problème à régler.
-- **Le prix et le temps sont les principaux blocages** : le prix revient chez Lucas et Inès, le temps chez Sarah, et Lucas passe environ deux heures par semaine à s'organiser.
-- **Chacun pose sa condition** : un prix bas, une utilisation sans saisie, des informations fiables sur les allergènes.
-
-**Hypothèse retenue :** notre cible se définit d'abord par **l'objectif ou la contrainte alimentaire**. Les étudiants et jeunes actifs sont les plus concernés, car ils manquent de temps et de budget. Quatre réponses ne suffisent pas à la valider : le questionnaire devra la confirmer.
+**Ce qui contredit nos hypothèses.** Le budget n'est pas le premier blocage de tous : pour Sarah, c'est le temps, et pour Inès, la peur de se tromper compte autant que le prix. Suivre ses macros ne suffit pas non plus : l'appli de Sarah lui dit qu'elle a trop mangé, mais jamais quoi manger. Enfin, c'est l'objectif ou la contrainte alimentaire qui crée le besoin : sans objectif ni contrainte, la personne hors cible ne paierait pas.
 
 ## 3. Carte des parties prenantes
 
@@ -80,7 +58,7 @@ flowchart LR
 
     S -. conseillent .-> U
     C -. influencent les choix .-> U
-    U == "courses ≈ Y € / sem." ==> M
+    U == "courses de la semaine" ==> M
     U == abonnement premium ==> N
     M == promos sponsorisées ==> N
     P == prévention ==> N
@@ -88,7 +66,7 @@ flowchart LR
 ```
 
 Légende : `==>` flux d'argent · `-.->` influence · `-->` valeur rendue.
-**Douleur principale** de l'utilisateur : ≈ X h / semaine à planifier, budget qui dérape, risque santé.
+**Douleur principale** de l'utilisateur : ≈ 2 h / semaine à planifier, budget qui dérape, risque santé.
 
 ## 4. Paysage concurrentiel
 
@@ -136,7 +114,7 @@ Nous créons donc un **nouveau projet open source**, en nous inspirant des briqu
 
 ## Déclaration d'usage de l'IA
 
-Nous avons utilisé Claude Code (modèle Claude Opus) pour convertir notre présentation en README Markdown, générer les schémas Mermaid (parcours, parties prenantes, matrice) et proposer une première version du tableau comparatif.
+Nous avons utilisé Claude Code (modèle Claude Opus) pour convertir notre présentation en README Markdown, générer les schémas Mermaid (parcours, parties prenantes, matrice) et proposer une première version du tableau comparatif. Claude Code a aussi aidé à rédiger la synthèse des preuves terrain et la fiche individuelle d'Aboubakar Bamba.
 Le problème, la solution, les cibles et les choix de positionnement viennent du groupe ; l'IA n'a interrogé aucun utilisateur.
 Nous avons relu et validé l'ensemble du contenu, dont nous restons responsables.
 

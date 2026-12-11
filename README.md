@@ -8,7 +8,7 @@ Projet Fil Rouge 2027 · Groupe 6 · Master Tech-Lead / CTO · HETIC. Énoncé :
 
 ## Le problème
 
-Les étudiants et jeunes actifs qui suivent un objectif ou une contrainte alimentaire ont du mal à planifier chaque semaine des repas adaptés à leur objectif et à leur budget, parce que les informations sont éparpillées entre applis de calories, sites de recettes et prix des magasins, qu'ils doivent recouper eux-mêmes. Cela leur coûte ≈ X h de planification et ≈ Y € de courses en trop par semaine, et souvent l'abandon de leur objectif.
+Les étudiants et jeunes actifs qui suivent un objectif ou une contrainte alimentaire ont du mal à planifier chaque semaine des repas adaptés à leur objectif et à leur budget, parce que les informations sont éparpillées entre applis de calories, sites de recettes et prix des magasins, qu'ils doivent recouper eux-mêmes. Cela leur coûte ≈ 2 h de planification par semaine, des courses plus chères que nécessaire, et souvent l'abandon de leur objectif.
 
 ## La solution
 
