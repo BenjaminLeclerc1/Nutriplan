@@ -1,6 +1,6 @@
 # Contribution et regard critique – Aboubakar Bamba (Jalon 1)
 
-**Ce que j'ai produit.** J'ai rédigé la partie [validation de la cible](./README.md#validation-de-la-cible--questions-réponses--aboubakar-bamba) du README du jalon 1, sous forme de questions-réponses, avec trois profils de notre cible (prise de masse, perte de poids, maladie cœliaque) et un profil hors cible pour comparer. Les questions posées :
+**Ce que j'ai produit.** J'ai rédigé les [questions-réponses de validation de la cible](./questions-reponses-validation-cible.md) et leur synthèse dans le [README du jalon 1](./README.md#2-preuves-terrain), avec trois profils de notre cible (prise de masse, perte de poids, maladie cœliaque) et un profil hors cible pour comparer. Les questions posées :
 
 - Quel est ton objectif ou ta contrainte alimentaire ?
 - Comment prépares-tu tes repas et tes courses ?
